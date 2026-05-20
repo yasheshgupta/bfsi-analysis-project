@@ -1,0 +1,7 @@
+transaction_id,client_id,amount,transaction_type,status
+TX101,C101,50000,Deposit,Success
+TX102,C102,12000,Withdrawal,Success
+TX103,C103,25000,Deposit,Pending
+TX104,C104,10000,Withdrawal,Failed
+TX105,C105,15000,Deposit,Success
+TX106,C101,30000,Withdrawal,Success

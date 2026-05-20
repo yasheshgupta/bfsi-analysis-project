@@ -1,0 +1,6 @@
+client_id,client_name,city,account_type,risk_profile
+C101,Rahul Sharma,Mumbai,Premium,High
+C102,Priya Mehta,Delhi,Standard,Medium
+C103,Amit Verma,Bangalore,Premium,High
+C104,Neha Singh,Pune,Standard,Low
+C105,Karan Patel,Ahmedabad,Basic,Medium
