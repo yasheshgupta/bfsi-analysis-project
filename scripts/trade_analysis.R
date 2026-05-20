@@ -37,3 +37,8 @@ print(summary_stock)
 cat("==================================================\n")
 cat("             END OF TRANSACTION REPORT            \n")
 cat("==================================================\n")
+
+cat("\n[5] METRIC: AVERAGE TRADE PRICE\n")
+cat("--------------------------------------------------\n")
+avg_price <- mean(trades$price)
+cat("Average Price per Trade: ₹", round(avg_price, 2), "\n")
